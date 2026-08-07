@@ -1,0 +1,7 @@
+Query,Average(ms),Minimum(ms),Maximum(ms),P50(ms),P95(ms)
+Count Nodes,58.39,53.38,132.77,56.36,64.14
+Point Lookup,64.89,57.21,137.57,60.51,86.88
+1-Hop Traversal,64.48,57.54,345.84,60.44,66.82
+2-Hop Traversal,57.93,53.85,95.19,56.85,61.48
+3-Hop Traversal,58.72,53.58,132.73,57.33,61.90
+Aggregation,58.51,53.23,99.70,55.82,84.18
